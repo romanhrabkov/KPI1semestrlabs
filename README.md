@@ -30,14 +30,9 @@ A square with side 4 has perimeter 16 and area 16. Replace `lab1` with the targe
 
 ## More C++ labs
 
-For a short refresher, start with the linked list. For a longer project, follow the calculator into the interpreter.
+Start with the CSV exercise for file handling, or compare the calculator and interpreter to see how expression evaluation evolves.
 
 - [Scholarship ranking from CSV files in C++](https://github.com/romanhrabkov/op-lab2cpp)
 - [Expression calculator with the shunting-yard algorithm in C++](https://github.com/romanhrabkov/op-lab3cpp)
 - [LZW file compression and decompression in C++](https://github.com/romanhrabkov/op-lab4cpp)
 - [Expression interpreter with an abstract syntax tree in C++](https://github.com/romanhrabkov/op-lab5cpp)
-- [Moving the largest character to the front of a linked list in C++](https://github.com/romanhrabkov/asd-lab4cpp)
-
-## Desktop lab
-
-- [File viewer with Python and Tkinter](https://github.com/romanhrabkov/BPDLab7)
