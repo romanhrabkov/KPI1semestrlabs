@@ -38,9 +38,6 @@ For a short refresher, start with the linked list. For a longer project, follow 
 - [Expression interpreter with an abstract syntax tree in C++](https://github.com/romanhrabkov/op-lab5cpp)
 - [Moving the largest character to the front of a linked list in C++](https://github.com/romanhrabkov/asd-lab4cpp)
 
-## Web and desktop labs
+## Desktop lab
 
-- [Agricultural storefront with Razor Pages](https://github.com/romanhrabkov/WSLab1)
-- [Products and purchases with ASP.NET MVC](https://github.com/romanhrabkov/InternetLabwork1)
-- [ASP.NET Core Identity and SQL Server](https://github.com/romanhrabkov/WebApplicationExample)
 - [File viewer with Python and Tkinter](https://github.com/romanhrabkov/BPDLab7)
